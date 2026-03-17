@@ -1,0 +1,59 @@
+li {
+    list-style: none;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-container{
+    background-color: rgb(140, 141, 142);
+    padding: 10px;
+}
+
+.header{
+    text-align: center;
+}
+
+.paragraph-container{
+    text-align: center;
+}
+
+.form-container{
+    padding: 20px;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+h3{
+    text-align: center;
+}
+
+input{
+    border: 3px solid black;
+}
+
+button{
+    border: 3px solid black;
+    cursor: pointer;
+}
+
+footer{
+    background-color: rgb(140, 141, 142);
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
